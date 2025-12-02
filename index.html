@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Audio Workstation Ultra Pro STANDARD</title>
+<link rel="stylesheet" href="css/ui.css">
+<link rel="stylesheet" href="css/themes.css">
+<link rel="stylesheet" href="css/dsp-panels.css">
+</head>
+<body class="theme-dark">
+<header>
+  <h1>🎧 Audio Workstation Ultra Pro STANDARD</h1>
+  <button id="themeToggle" class="btn">🌙 / ☀️</button>
+</header>
+
+<section class="panel">
+  <h2>Playlist</h2>
+  <div id="track-list"></div>
+</section>
+
+<section id="player" class="panel hidden">
+  <h2>Waveform</h2>
+  <canvas id="waveform"></canvas>
+
+  <h2>Spectrogram</h2>
+  <canvas id="spectrogram"></canvas>
+
+  <div class="controls">
+    <button id="play" class="btn-big">▶</button>
+    <button id="pause" class="btn-big">⏸</button>
+    <button id="stop" class="btn-big">⏹</button>
+  </div>
+
+  <input type="range" id="progress">
+
+  <h2>EQ 10 bandes</h2>
+  <div id="eq10" class="eq-grid"></div>
+
+  <h2>DSP</h2>
+  <label>Reverb Mix <input type="range" id="revMix" min="0" max="1" step="0.05" value="0.3"></label>
+  <label>Delay Time <input type="range" id="delayTime" min="0" max="1" step="0.01" value="0.25"></label>
+  <label>Compressor Threshold <input type="range" id="compThresh" min="-60" max="0" step="1" value="-24"></label>
+
+</section>
+
+<script src="js/main.js"></script>
+<script src="js/playlist.js"></script>
+<script src="js/audio-engine.js"></script>
+<script src="js/dsp-eq10.js"></script>
+<script src="js/dsp-delay.js"></script>
+<script src="js/dsp-reverb.js"></script>
+<script src="js/dsp-compressor.js"></script>
+<script src="js/analyzer-visuals.js"></script>
+<script src="js/waveform.js"></script>
+<script src="js/theming.js"></script>
+
+</body>
+</html>
